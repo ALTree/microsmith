@@ -123,7 +123,7 @@ func main() {
 }
 
 var crashWhitelist = []*regexp.Regexp{
-	regexp.MustCompile("untyped bool"),
+	regexp.MustCompile("channel element type too large"),
 }
 
 func Fuzz(bo microsmith.BuildOptions) {

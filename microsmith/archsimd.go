@@ -10,42 +10,6 @@ import (
 
 var SimdTypes []ExternalType
 
-// var SimdInt32x8 = ExternalType{
-// 	Pkg:     "archsimd",
-// 	N:       "Int32x8",
-// 	Builder: nil,
-// }
-
-// var SimdMask32x8 = ExternalType{
-// 	Pkg:     "archsimd",
-// 	N:       "Mask32x8",
-// 	Builder: nil,
-// }
-
-// var SimdFloat32x8 = ExternalType{
-// 	Pkg:     "archsimd",
-// 	N:       "Float32x8",
-// 	Builder: nil,
-// }
-
-// var SimdInt64x8 = ExternalType{
-// 	Pkg:     "archsimd",
-// 	N:       "Int64x8",
-// 	Builder: nil,
-// }
-
-// var SimdMask64x8 = ExternalType{
-// 	Pkg:     "archsimd",
-// 	N:       "Mask64x8",
-// 	Builder: nil,
-// }
-
-// var SimdFloat64x8 = ExternalType{
-// 	Pkg:     "archsimd",
-// 	N:       "Float64x8",
-// 	Builder: nil,
-// }
-
 func init() {
 	ImportedPkgs = append(ImportedPkgs, "simd/archsimd")
 
